@@ -26,16 +26,5 @@
 ### Running the Visualization standalone
 1. Open a terminal window.
 2. Navigate to "/CMS-Data-HW/Data Visualization/"
-3. Run the following command: "python cms_data_visualization"
-4. The generated html should open automatically in your default browser and display the Visualization.
-
-### Running the Visualization in Jupyter
-1. Run the following command in terminal: "jupyter notebook"
-  * It is recommended that you navigate to "/CMS-Data-HW/Data Visualization/"
-3. When the browser window opens, use Jupyter to navigate to "Data Visualization/cms_data_visualization.ipynb"
-
-### Running the Visualization standalone
-1. Open a terminal window.
-2. Navigate to "/CMS-Data-HW/Data Visualization/"
-3. Run the following command: "python cms_data_visualization"
+3. Run the following command: "python cms_data_visualization.py"
 4. The generated html should open automatically in your default browser and display the Visualization.
