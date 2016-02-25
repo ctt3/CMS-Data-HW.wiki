@@ -1,14 +1,15 @@
 # Python Web Client
 
-### Viewing the code execution step by step
-1. Use your browser of choice to open "Web Client/web_client_pokitdok_api.html"
+### Viewing the Web Client execution step by step
+1. Use your browser of choice to open "/CMS-Data-HW/Web Client/web_client_pokitdok_api.html"
 
-### Installing Dependencies
+### Installing Dependencies Manually
 1. **Python 2.7**
-  * Python 2.7 can be downloaded [here.](https://www.python.org/downloads/release/python-2710/ "Python 2.7 Download")
+  * Python 2.7 can be downloaded <a href="https://www.python.org/downloads/release/python-2710/" title="Python 2.7 Download" target="_blank">HERE.</a>
 2. **PokItDok**
-  1. Open a terminal window.
-  2. Run the following command: "pip install pokitdok"
+  1. Run the following command in terminal: "pip install pokitdok"
+3. **Jupyter**
+  1. Run the following command in terminal: "pip install jupyter"
 
 ### Running the Web Client in Jupyter
 1. Run the following command in terminal: "jupyter notebook"
